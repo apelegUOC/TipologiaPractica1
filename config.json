@@ -1,0 +1,9 @@
+{
+  "max_pages": 90,
+  "max_category_pages": 3,
+  "max_papers_per_page": 10,
+  "headless": false,
+  "browser_mode": "selenium",
+  "output_file": "dataset/ssrn_papers_normalizado_final.csv",
+  "selected_networks": ["arn", "cjrn", "compscirn"]
+}
